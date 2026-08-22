@@ -21,7 +21,7 @@ cask "note-rang" do
   # "Note Rang"이라 **공백이 들어가고**, URL에서는 %20으로 인코딩해야 한다. 워크플로가
   # 릴리스 자산의 실제 이름과 이 규칙이 어긋나면 실패하도록 검증한다(어긋난 채 나가면
   # `brew install`이 404로 죽는다).
-  url "https://github.com/HaruPlan/note-rang/releases/download/v#{version}/Note%20Rang_#{version}_universal.dmg"
+  url "https://github.com/HaruPlan/note-rang/releases/download/v#{version}/NoteRang_#{version}_universal.dmg"
   name "Note Rang"
   desc "Floating markdown sticky notes"
   homepage "https://github.com/HaruPlan/note-rang"
