@@ -3,8 +3,8 @@
 # 치환해 tap 리포로 밀어 넣는다. 그래서 아래 두 줄의 **형식**(들여쓰기 2칸 + 큰따옴표)을 바꾸면
 # 자동화가 조용히 깨진다. 여기 박힌 sha256 0…0은 자리표시자다(tap의 것이 실제 값).
 cask "note-rang" do
-  version "0.0.4"
-  sha256 "b401eda63c34f60db85b93697191a08d563ed28e9484f7c90e8057634845c6c1"
+  version "0.0.5"
+  sha256 "8e9798ec754a4c8cd5f10c2b730eaf64d70d8a8fe1bc47d743388a651acceef3"
 
   # 파일명은 번들러가 `{productName}_{version}_{arch}.dmg`로 만든다 — productName이
   # "Note Rang"이라 **공백이 들어가고**, URL에서는 %20으로 인코딩해야 한다. 워크플로가
